@@ -1,0 +1,30 @@
+
+Own  Area Type Code                                       Ownership   Area Type
+---  --------------  ----------------------------------------------  ----------
+0    County          Total Covered                                   County
+5    MSA             Private                                         Metro Area
+4    Nation          International Government                        Nation
+3    State           Local Government                                State
+2    County          State Government                                County
+1    MSA             Federal Government                              Metro Area
+8    Nation          Total Government                                Nation
+9    State           Total UI Covered (Excludes Federal Government)  State
+
+The FORMAT Procedure
+Format Name: $BLSAREA
+    Start            End    Label
+   County         County    County
+      MSA            MSA    Metro Area
+   Nation         Nation    Nation
+    State          State    State
+
+Format Name: $BLSOWN
+    Start            End    Label
+        0              0    Total Covered
+        5              5    Private
+        4              4    International Government
+        3              3    Local Government
+        2              2    State Government
+        1              1    Federal Government
+        8              8    Total Government
+        9              9    Total UI Covered (Excludes Federal Government)

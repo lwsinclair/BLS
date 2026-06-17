@@ -1,0 +1,18 @@
+                                 County_2017 after %varfix: disclosure code normalized                                  
+
+Area_Code  Industry  Annual_Average_Weekly_Wage  Annual_Average_Status_Code
+11001      Total                           1450  N
+24031      Total                           1320
+24033      Mining                           980
+51013      Total                           1610  N
+51059      Retail                           720
+
+                                 County_2017 after %varfix: disclosure code normalized                                  
+
+                                                   The FREQ Procedure
+
+                                                        Cumulative    Cumulative
+Annual_Average_Status_Code    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------
+                                      3     60.00            3        60.00
+N                                     2     40.00            5       100.00

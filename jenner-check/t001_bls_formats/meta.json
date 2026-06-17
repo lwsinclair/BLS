@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_bls_formats",
+  "source_file": "prog/BLS Formats.sas",
+  "source_blob_sha": "0b6cb53c491e1394be15bb5d62a9cde59f43e855",
+  "source_commit": "828ef686d6f6f0fa93a86aa34593a3ba9721223f",
+  "tier": "real_data",
+  "notes": "PROC FORMAT $BLSown (8 ranges) and $BLSarea (4 ranges) reproduced verbatim from BLS Formats.sas. Added a small datalines demo + PROC PRINT applying both via PUT, and PROC FORMAT FMTLIB to dump the catalog. Upstream builds these into the BLS format library via %DCData_lib; here they stand alone."
+}

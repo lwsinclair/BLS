@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_varfix_status_code",
+  "source_file": "prog/Read BLS.sas",
+  "source_blob_sha": "1ea5189f689bc72ecc3ed4f50cd8aa134ce483ef",
+  "source_commit": "828ef686d6f6f0fa93a86aa34593a3ba9721223f",
+  "tier": "real_data",
+  "notes": "%varfix macro body reproduced verbatim from Read BLS.sas (rename + N-flag normalization of Annual_Average_Status_Code). Looped over a single year (2017) against a 5-row mock County_2017 dataset shaped like BLSraw.County_<year>. PROC PRINT + PROC FREQ confirm 3 blanked / 2 'N' retained. External L:\\Libraries\\BLS data and %DCData macros not needed for this fragment."
+}
